@@ -1,0 +1,44 @@
+{
+    "pay_20251205_143349_1087968824": {
+        "user_id": "1087968824",
+        "username": "GroupAnonymousBot",
+        "full_name": "Group",
+        "amount": 100000,
+        "date": "2025-12-05T14:33:49.072924",
+        "status": "pending",
+        "receipt_file_id": "AgACAgIAAyEFAATP66NFAAMNaTKl_HlpbltrQtidl31qVyZO5fUAAn0Raxs-xIhJSjToucYxa_cBAAMCAAN5AAM2BA"
+    },
+    "pay_20251205_143722_7370378530": {
+        "user_id": "7370378530",
+        "username": "bxrmjnvch",
+        "full_name": "_baxromjonovich_",
+        "amount": 100000,
+        "date": "2025-12-05T14:37:22.347956",
+        "status": "cancelled",
+        "receipt_file_id": "AgACAgIAAxkBAAMWaTKn0uBLT0MT2c9dwiZ7kLR0WcgAAoAOaxubRpFJ5iALhijapgsBAAMCAAN3AAM2BA",
+        "cancelled_at": "2025-12-05T14:37:31.197362",
+        "cancelled_by": "2110945697"
+    },
+    "pay_20251205_150555_7370378530": {
+        "user_id": "7370378530",
+        "username": "bxrmjnvch",
+        "full_name": "_baxromjonovich_",
+        "amount": 100000,
+        "date": "2025-12-05T15:05:55.300416",
+        "status": "confirmed",
+        "receipt_file_id": "AgACAgIAAxkBAAMWaTKn0uBLT0MT2c9dwiZ7kLR0WcgAAoAOaxubRpFJ5iALhijapgsBAAMCAAN3AAM2BA",
+        "confirmed_at": "2025-12-05T15:06:11.322374",
+        "confirmed_by": "2110945697"
+    },
+    "pay_20251206_122830_7370378530": {
+        "user_id": "7370378530",
+        "username": "bxrmjnvch",
+        "full_name": "_baxromjonovich_",
+        "amount": 100000,
+        "date": "2025-12-06T12:28:30.428526",
+        "status": "confirmed",
+        "receipt_file_id": "AgACAgIAAxkBAAMvaTPbIFY5oAjN2fk01-0iHd33oUEAAgEMaxsp76BJL799HFA5_6EBAAMCAAN3AAM2BA",
+        "confirmed_at": "2025-12-06T12:28:51.583028",
+        "confirmed_by": "2110945697"
+    }
+}
