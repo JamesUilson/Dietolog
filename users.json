@@ -7,5 +7,14 @@
         "banned": true,
         "join_date": "2025-11-06T12:28:51.585288",
         "reminders_sent": []
+    },
+    "1426982": {
+        "username": "DOKTOR_NARGIZA",
+        "full_name": "Наргиза Махкамова",
+        "subscription_end": null,
+        "in_group": false,
+        "banned": false,
+        "join_date": "2025-12-08T14:49:57.348584",
+        "reminders_sent": []
     }
 }
